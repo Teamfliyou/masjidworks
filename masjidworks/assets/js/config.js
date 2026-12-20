@@ -65,7 +65,7 @@ window.MASJIDWORKS = {
       icone: 'book',
       description: 'La gestion de l’école de la mosquée, au même endroit pour toute l’équipe pédagogique.',
       points: ['Inscriptions et élèves', 'Classes et enseignants', 'Suivi des élèves'],
-      url: 'http://6ptgsk2ebhbaphaymroolwey.91.134.138.16.sslip.io',  // vitrine Qalamio (adresse provisoire Coolify)
+      url: 'https://6ptgsk2ebhbaphaymroolwey.91.134.138.16.sslip.io',  // vitrine Qalamio (adresse provisoire Coolify)
       source: ''
     },
     {
