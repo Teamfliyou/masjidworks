@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MasjidWorks — Les outils libres des mosquées</title>
+<meta name="description" content="MasjidWorks rassemble les logiciels open source pour gérer les mosquées : MAWAQIT, Qalamio, Amana et les projets à venir. Mosquée pilote : Saint-Omer.">
+<meta name="theme-color" content="#0E3B30">
+<meta property="og:title" content="MasjidWorks — Les outils libres des mosquées">
+<meta property="og:description" content="Horaires de prière, école, comptabilité, secrétariat : des logiciels open source pensés pour le quotidien des mosquées.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#projets">Aller aux projets</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<!-- ============ EN-TÊTE ============ -->
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a href="#top" class="brand" aria-label="MasjidWorks, retour en haut">
+      <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="6" y="6" width="24" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="6" y="6" width="24" height="24" rx="2" fill="none" stroke="#B8862F" stroke-width="2.2" transform="rotate(45 18 18)"/><circle cx="18" cy="18" r="3" fill="currentColor"/></svg>
+      <span>Masjid<b>Works</b></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#projets">Projets</a>
+      <a href="#feuille-de-route">Feuille de route</a>
+      <a href="#pilote">Mosquée pilote</a>
+      <a href="#mosquees-test">Mosquées test</a>
+      <a href="#contribuer">Contribuer</a>
+    </nav>
+    <button class="btn btn-primary nav-cta" type="button" data-contact="test">Devenir mosquée test</button>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav id="menu-mobile" class="menu-mobile" hidden aria-label="Menu mobile">
+    <a href="#projets">Projets</a>
+    <a href="#feuille-de-route">Feuille de route</a>
+    <a href="#pilote">Mosquée pilote</a>
+    <a href="#mosquees-test">Mosquées test</a>
+    <a href="#contribuer">Contribuer</a>
+    <button class="btn btn-primary" type="button" data-contact="test">Devenir mosquée test</button>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ============ ACCUEIL ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <svg class="hero-pattern spin" viewBox="0 0 520 520">
+      <g fill="none" stroke="currentColor" stroke-width="1.1">
+        <rect x="110" y="110" width="300" height="300"/><rect x="110" y="110" width="300" height="300" transform="rotate(45 260 260)"/>
+        <rect x="160" y="160" width="200" height="200"/><rect x="160" y="160" width="200" height="200" transform="rotate(45 260 260)"/>
+        <rect x="60" y="60" width="400" height="400" transform="rotate(22.5 260 260)"/><rect x="60" y="60" width="400" height="400" transform="rotate(67.5 260 260)"/>
+        <circle cx="260" cy="260" r="60"/><circle cx="260" cy="260" r="235"/>
+      </g>
+    </svg>
+    <div class="glow glow-1"></div><div class="glow glow-2"></div>
+  </div>
+
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="pill rise d1"><span class="dot pulse"></span><span id="hero-places">Phase de test ouverte</span></p>
+      <h1 class="rise d2">Les outils libres qui font tourner <em>nos mosquées</em>.</h1>
+      <p class="lead rise d3">Horaires de prière, école, comptabilité, réunions, secrétariat… MasjidWorks rassemble les logiciels <strong>open source</strong> pensés pour le quotidien des mosquées — ceux qui existent déjà, et ceux qu’on construit ensemble.</p>
+      <div class="hero-actions rise d4">
+        <a class="btn btn-primary btn-lg" href="#projets">Explorer les projets
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <button class="btn btn-ghost btn-lg" type="button" data-contact="projet">Proposer un outil</button>
+      </div>
+      <dl class="stats rise d5" id="stats"></dl>
+    </div>
+
+    <div class="hero-visual rise d4" aria-hidden="true">
+      <div class="orbit">
+        <div class="orbit-ring r1"></div>
+        <div class="orbit-ring r2"></div>
+        <div class="orbit-core">
+          <svg viewBox="0 0 36 36"><rect x="6" y="6" width="24" height="24" rx="2" fill="none" stroke="#E2C68C" stroke-width="1.6"/><rect x="6" y="6" width="24" height="24" rx="2" fill="none" stroke="#E2C68C" stroke-width="1.6" transform="rotate(45 18 18)"/><circle cx="18" cy="18" r="3" fill="#E2C68C"/></svg>
+        </div>
+        <div class="orbit-track" id="orbit-track"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BANDEAU ============ -->
+<div class="marquee-wrap band" role="region" aria-label="En bref">
+  <div class="marquee" id="marquee"></div>
+</div>
+
+<!-- ============ PROJETS ============ -->
+<section id="projets" class="section">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">Le catalogue</p>
+      <h2>Un outil pour chaque besoin de la mosquée</h2>
+      <p class="section-lead">Chaque projet est indépendant : une mosquée peut en utiliser un, deux ou tous. Cliquez pour ouvrir l’outil ou en savoir plus.</p>
+    </header>
+
+    <div class="toolbar reveal">
+      <div class="filters" role="tablist" aria-label="Filtrer les projets" id="filters"></div>
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <span class="sr-only">Rechercher un projet</span>
+        <input type="search" id="search" placeholder="Rechercher : école, compta, dons…" autocomplete="off">
+      </label>
+    </div>
+
+    <div class="grid-projects" id="projects"></div>
+    <p class="empty" id="empty" hidden>Aucun projet ne correspond. <button type="button" class="linklike" data-contact="projet">Proposez-le !</button></p>
+  </div>
+</section>
+
+<!-- ============ FEUILLE DE ROUTE ============ -->
+<section id="feuille-de-route" class="section section-sand">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">Feuille de route</p>
+      <h2>Ce qui existe, ce qui arrive, ce qu’on prépare</h2>
+      <p class="section-lead">MasjidWorks grandit avec les mosquées. D’autres projets sont en cours : voici où en est chacun.</p>
+    </header>
+    <ol class="roadmap" id="roadmap"></ol>
+  </div>
+</section>
+
+<!-- ============ FONCTIONNEMENT ============ -->
+<section id="fonctionnement" class="section">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">Devenir mosquée test</p>
+      <h2>Comment ça se passe</h2>
+    </header>
+    <ol class="steps">
+      <li class="reveal"><span class="num">01</span><h3>Vous proposez votre mosquée</h3><p>Vous nous écrivez et présentez votre mosquée et ses besoins : école, comptabilité, secrétariat…</p></li>
+      <li class="reveal"><span class="num">02</span><h3>Vous testez les outils</h3><p>Votre équipe utilise Qalamio et Amana dans la vie réelle de la mosquée, comme à Saint-Omer.</p></li>
+      <li class="reveal"><span class="num">03</span><h3>Vos retours font avancer</h3><p>Ce qui manque, ce qui gêne, ce qui marche : vos remarques orientent les prochaines versions.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ MOSQUÉE PILOTE ============ -->
+<section id="pilote" class="section section-sand">
+  <div class="wrap pilote">
+    <div class="pilote-logo reveal">
+      <div class="ring spin-rev" aria-hidden="true"></div>
+      <div class="logo-disc" id="pilote-logo"></div>
+    </div>
+    <div class="pilote-text reveal">
+      <p class="eyebrow">Mosquée pilote</p>
+      <h2>La mosquée de Saint-Omer, première mosquée test</h2>
+      <p class="section-lead">La mosquée de Saint-Omer est la première à utiliser et tester ces outils en conditions réelles. Ses retours permettent d’améliorer chaque projet avant de l’ouvrir à d’autres mosquées.</p>
+      <div class="chips">
+        <span class="chip chip-green"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Saint-Omer · Pas-de-Calais</span>
+        <span class="chip">Mosquée test n°1</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOSQUÉES TEST ============ -->
+<section id="mosquees-test" class="section section-dark">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow eyebrow-gold">Appel à mosquées</p>
+      <h2 id="test-title">Nous recherchons des mosquées pour tester Qalamio et Amana</h2>
+      <p class="section-lead">Votre mosquée veut une école mieux organisée, une comptabilité plus claire ou un secrétariat simplifié ? Rejoignez Saint-Omer parmi les premières mosquées test.</p>
+    </header>
+    <div class="meter reveal">
+      <div class="meter-top"><span>Mosquées test</span><span id="meter-label" class="gold"></span></div>
+      <div class="meter-bar"><span id="meter-fill" class="fill"></span></div>
+    </div>
+  </div>
+  <div class="marquee-wrap slots-wrap" role="region" aria-label="Places de mosquées test">
+    <div class="marquee marquee-rev" id="slots"></div>
+  </div>
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <div>
+        <h3>Votre mosquée peut être la prochaine</h3>
+        <p>Quelques informations sur votre mosquée suffisent. On vous recontacte.</p>
+      </div>
+      <button class="btn btn-gold btn-lg" type="button" data-contact="test">Proposer ma mosquée
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTRIBUER ============ -->
+<section id="contribuer" class="section">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">Contribuer</p>
+      <h2>Il manque un outil ? Ajoutons-le.</h2>
+      <p class="section-lead">MasjidWorks est un catalogue ouvert. Si vous connaissez — ou développez — un logiciel libre utile aux mosquées, il a sa place ici.</p>
+    </header>
+    <div class="grid-3">
+      <button type="button" class="contrib card reveal" data-contact="projet">
+        <span class="contrib-ico ico-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+        <h3>Proposer un projet</h3>
+        <p>Un outil open source existe déjà ? Envoyez-nous son nom et son lien, on l’ajoute au catalogue.</p>
+        <span class="contrib-go">Proposer →</span>
+      </button>
+      <button type="button" class="contrib card reveal" data-contact="besoin">
+        <span class="contrib-ico ico-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
+        <h3>Exprimer un besoin</h3>
+        <p>Votre mosquée galère sur quelque chose (planning, dons, inventaire…) ? Dites-le : c’est comme ça que naissent les projets.</p>
+        <span class="contrib-go">Décrire mon besoin →</span>
+      </button>
+      <a class="contrib card reveal" id="contrib-code" href="#" data-contact="dev">
+        <span class="contrib-ico ico-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>
+        <h3>Contribuer au code</h3>
+        <p>Développeur, designer, traducteur ? Les projets sont ouverts : chaque coup de main compte.</p>
+        <span class="contrib-go" id="contrib-code-label">Me porter volontaire →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POURQUOI L'OPEN SOURCE ============ -->
+<section class="section section-sand">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">Pourquoi l’open source</p>
+      <h2>Des outils qui appartiennent à la communauté</h2>
+    </header>
+    <div class="grid-3">
+      <div class="value card reveal"><span class="contrib-ico ico-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span><h3>Code ouvert</h3><p>Le code source est public : chacun peut voir comment les outils fonctionnent.</p></div>
+      <div class="value card reveal"><span class="contrib-ico ico-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Transparence</h3><p>Une mosquée sait ce que fait son logiciel, sans boîte noire, et garde la main sur ses données.</p></div>
+      <div class="value card reveal"><span class="contrib-ico ico-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16.5 14.6c2.6.3 4.4 2 5 5"/></svg></span><h3>Fait ensemble</h3><p>Les mosquées test participent directement à l’amélioration des projets.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="section">
+  <div class="wrap faq-wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">Questions fréquentes</p>
+      <h2>Bon à savoir</h2>
+    </header>
+    <div class="faq reveal">
+      <details><summary>Faut-il utiliser tous les outils ?</summary><p>Non. Chaque projet est indépendant : une mosquée peut n’utiliser que MAWAQIT, ou seulement Qalamio pour son école, ou tout à la fois.</p></details>
+      <details><summary>Qu’est-ce qu’une « mosquée test » ?</summary><p>Une mosquée qui utilise Qalamio et/ou Amana avant leur ouverture publique et qui partage ses retours. Le nombre de places est limité pour pouvoir accompagner chaque mosquée.</p></details>
+      <details><summary>Je développe un outil libre pour les mosquées, peut-il apparaître ici ?</summary><p>Oui, c’est tout l’objectif. Utilisez « Proposer un projet » : indiquez son nom, son lien et ce qu’il fait.</p></details>
+      <details><summary>Quand Qalamio et Amana seront-ils disponibles ?</summary><p>Ils sont en phase de test à Saint-Omer. Dès que leurs liens publics seront prêts, les boutons du site mèneront directement aux outils.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ PIED DE PAGE ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand brand-light">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect x="6" y="6" width="24" height="24" rx="2" fill="none" stroke="#7FB8A4" stroke-width="2.2"/><rect x="6" y="6" width="24" height="24" rx="2" fill="none" stroke="#E2C68C" stroke-width="2.2" transform="rotate(45 18 18)"/></svg>
+          <span>Masjid<b>Works</b></span>
+        </span>
+        <p>Les outils libres des mosquées. Un catalogue ouvert de logiciels open source pour gérer les mosquées.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Liens du pied de page">
+        <div><span class="footer-title">Projets</span><div id="footer-projects"></div></div>
+        <div><span class="footer-title">Participer</span>
+          <a href="#pilote">Mosquée pilote</a>
+          <a href="#mosquees-test">Mosquées test</a>
+          <button type="button" data-contact="projet">Proposer un outil</button>
+          <button type="button" data-contact="autre">Nous contacter</button>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> MasjidWorks · Projets open source</span>
+      <a href="#top">Haut de page ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FENÊTRE : FICHE PROJET ============ -->
+<div id="modal-project" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mp-title">
+    <button type="button" class="modal-x" data-close aria-label="Fermer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="mp-body"></div>
+  </div>
+</div>
+
+<!-- ============ FENÊTRE : CONTACT ============ -->
+<div id="modal-contact" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="mc-title">
+    <button type="button" class="modal-x" data-close aria-label="Fermer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <p class="eyebrow" id="mc-eyebrow">Nous écrire</p>
+    <h2 id="mc-title" class="modal-title">Proposer ma mosquée</h2>
+
+    <div id="step-edit">
+      <div class="seg" role="radiogroup" aria-label="Type de demande" id="seg">
+        <label><input type="radio" name="type" value="test" checked><span>Mosquée test</span></label>
+        <label><input type="radio" name="type" value="projet"><span>Proposer un projet</span></label>
+        <label><input type="radio" name="type" value="besoin"><span>Un besoin</span></label>
+        <label><input type="radio" name="type" value="dev"><span>Contribuer</span></label>
+        <label><input type="radio" name="type" value="autre"><span>Autre</span></label>
+      </div>
+      <form id="contact-form" novalidate>
+        <div class="form-grid">
+          <label data-for="test besoin"><span>Nom de la mosquée <em>*</em></span><input class="field" type="text" name="mosque"></label>
+          <label data-for="test besoin">Ville<input class="field" type="text" name="city"></label>
+          <label data-for="projet"><span>Nom du projet <em>*</em></span><input class="field" type="text" name="project"></label>
+          <label data-for="projet">Lien du projet<input class="field" type="url" name="link" placeholder="https://…"></label>
+          <label data-for="dev">Vos compétences<input class="field" type="text" name="skills" placeholder="Développement, design, traduction…"></label>
+          <label>Votre nom<input class="field" type="text" name="name" autocomplete="name"></label>
+          <label><span>Votre email <em>*</em></span><input class="field" type="email" name="email" autocomplete="email"></label>
+        </div>
+        <fieldset data-for="test">
+          <legend>Projets qui vous intéressent</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="qalamio" checked>Qalamio</label>
+            <label><input type="checkbox" name="amana" checked>Amana</label>
+          </div>
+        </fieldset>
+        <label class="full">Message<textarea class="field" rows="4" name="message" id="f-message"></textarea></label>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Continuer
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+    </div>
+
+    <div id="step-ready" hidden>
+      <div class="ready">
+        <span class="ready-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>
+        <div><strong>Votre message est prêt</strong><span id="ready-sub"></span></div>
+      </div>
+      <pre class="preview" id="preview"></pre>
+      <p class="muted" id="ready-hint"></p>
+      <div class="ready-actions">
+        <a class="btn btn-primary btn-lg" id="mailto-link" href="#">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Envoyer par email</a>
+        <button class="btn btn-ghost btn-lg" type="button" id="copy-btn">Copier le message</button>
+      </div>
+      <button class="linklike" type="button" id="edit-form">← Modifier</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

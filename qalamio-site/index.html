@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qalamio — L’école de la mosquée, enfin bien organisée</title>
+<meta name="description" content="Qalamio, logiciel libre de gestion scolaire pour les écoles de mosquées : inscriptions, appel, notes, Coran, bulletins, emploi du temps, espace parents.">
+<meta name="theme-color" content="#0F3A2E">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a href="#top" class="brand"><img src="assets/logo.png" alt="" width="36" height="36"><span>Qalamio</span></a>
+    <nav class="nav" aria-label="Navigation">
+      <a href="#fonctions">Fonctionnalités</a>
+      <a href="#coran">Coran</a>
+      <a href="#familles">Familles</a>
+      <a href="#securite">Sécurité</a>
+      <a href="#open-source">Open source</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" id="cta-top" href="#rejoindre">Rejoindre les tests</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="menu" id="menu" hidden aria-label="Menu mobile">
+    <a href="#fonctions">Fonctionnalités</a><a href="#coran">Coran</a><a href="#familles">Familles</a><a href="#securite">Sécurité</a><a href="#open-source">Open source</a>
+    <a class="btn btn-primary" href="#rejoindre">Rejoindre les tests</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ACCUEIL -->
+<section class="hero">
+  <div class="hero-deco" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="grid-lines"></div></div>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <a class="pill rise" href="#" data-mw="">
+        <span class="dot"></span>Un projet <b>MasjidWorks</b> · en phase de test
+      </a>
+      <h1 class="rise d1">L’école de la mosquée,<br><em>enfin bien organisée.</em></h1>
+      <p class="lead rise d2">Inscriptions, appel, notes, Coran, bulletins, emploi du temps, paiements et espace parents : Qalamio réunit toute la vie de l’école au même endroit — pour l’administration, les enseignants et les familles.</p>
+      <div class="hero-actions rise d3">
+        <a class="btn btn-primary btn-lg" href="#rejoindre">Devenir établissement test
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="#fonctions">Voir les fonctionnalités</a>
+      </div>
+      <ul class="trust rise d4">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Utilisé à Saint-Omer</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Licence MIT</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Ordinateur et téléphone</li>
+      </ul>
+    </div>
+
+    <!-- Maquette de l'application -->
+    <div class="mock rise d3" aria-hidden="true">
+      <div class="mock-win">
+        <div class="mock-top"><i></i><i></i><i></i><span>Tableau de bord</span></div>
+        <div class="mock-body">
+          <aside class="mock-side">
+            <b class="on"></b><b></b><b></b><b></b><b></b><b></b><b></b>
+          </aside>
+          <div class="mock-main">
+            <div class="kpis">
+              <div><small>Élèves</small><strong data-count="148">148</strong></div>
+              <div><small>Classes</small><strong data-count="9">9</strong></div>
+              <div><small>Présence</small><strong><span data-count="96">96</span>%</strong></div>
+            </div>
+            <div class="mock-chart">
+              <span style="--h:45%"></span><span style="--h:62%"></span><span style="--h:55%"></span><span style="--h:78%"></span><span style="--h:70%"></span><span style="--h:88%"></span><span style="--h:82%"></span><span style="--h:94%"></span>
+            </div>
+            <div class="mock-rows">
+              <p><i class="ok"></i>Appel — Classe Niveau 2<em>fait</em></p>
+              <p><i class="wait"></i>Cahier de textes — Arabe CE<em>à remplir</em></p>
+              <p><i class="ok"></i>3 pré-inscriptions reçues<em>nouveau</em></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card fc1">
+        <span class="fc-ico">✓</span>
+        <div><b>Appel enregistré</b><small>12 présents · 1 retard</small></div>
+      </div>
+      <div class="float-card fc2">
+        <span class="fc-ico gold">★</span>
+        <div><b>Hizb validé</b><small>Niveau 5 · 4/4 rob’</small></div>
+      </div>
+    </div>
+  </div>
+  <p class="mock-note wrap">Illustration : les chiffres sont des exemples.</p>
+</section>
+
+<!-- BANDEAU -->
+<div class="band" aria-hidden="true"><div class="band-track" id="band"></div></div>
+
+<!-- POUR QUI -->
+<section class="section" id="pour-qui">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Pour toute l’équipe</p>
+      <h2>Chacun son espace, une seule école</h2>
+      <p class="sub">Qalamio montre à chacun ce dont il a besoin, et rien de plus.</p>
+    </header>
+    <div class="roles">
+      <article class="role reveal">
+        <span class="role-ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></span>
+        <h3>Administration</h3>
+        <p>Élèves, classes, enseignants, paiements, pré-inscriptions, documents et statistiques en temps réel.</p>
+        <ul><li>Tableau de bord dynamique</li><li>Suivi financier et reçus</li><li>Import CSV des élèves</li></ul>
+      </article>
+      <article class="role reveal">
+        <span class="role-ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg></span>
+        <h3>Enseignants</h3>
+        <p>Un accueil avec les cours du jour, et l’appel, le cahier de textes, les notes et le Coran en un geste.</p>
+        <ul><li>Appel pensé pour le téléphone</li><li>Cahier de textes et devoirs</li><li>Saisie des notes en grille</li></ul>
+      </article>
+      <article class="role reveal">
+        <span class="role-ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16.5 14.6c2.6.3 4.4 2 5 5"/></svg></span>
+        <h3>Familles</h3>
+        <p>Un espace parent clair : la journée, le travail à faire, les notes, la présence et les paiements.</p>
+        <ul><li>Plusieurs enfants, un seul compte</li><li>Pré-inscription en ligne</li><li>Paiements et reçus</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FONCTIONNALITÉS -->
+<section class="section section-soft" id="fonctions">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Fonctionnalités</p>
+      <h2>Tout ce qu’une école de mosquée fait déjà… en plus simple</h2>
+    </header>
+    <div class="tabs reveal" role="tablist" aria-label="Catégories" id="tabs">
+      <button role="tab" aria-selected="true" data-cat="all">Tout</button>
+      <button role="tab" aria-selected="false" data-cat="scol">Scolarité</button>
+      <button role="tab" aria-selected="false" data-cat="peda">Pédagogie</button>
+      <button role="tab" aria-selected="false" data-cat="admin">Administration</button>
+    </div>
+    <div class="features" id="features"></div>
+  </div>
+</section>
+
+<!-- CORAN -->
+<section class="section section-dark" id="coran">
+  <div class="wrap coran">
+    <div class="coran-text reveal">
+      <p class="eyebrow gold">Compétences Coran</p>
+      <h2>Un parcours de mémorisation en 11 niveaux</h2>
+      <p class="sub">Du Juz Amma jusqu’au Coran complet : sourate par sourate pour les premiers niveaux, puis rob’ par rob’ sur les 60 hizbs. Chaque élève suit son parcours (du bas vers le haut, depuis Ya-Sin, Al-Kahf ou libre) et Qalamio indique le prochain hizb conseillé.</p>
+      <div class="scale">
+        <span class="s0">Non acquis</span><span class="s1">En cours</span><span class="s2">Acquis</span><span class="s3">Maîtrisé</span>
+      </div>
+    </div>
+    <div class="levels reveal" id="levels" aria-label="Les 11 niveaux"></div>
+  </div>
+</section>
+
+<!-- PRÉ-INSCRIPTIONS -->
+<section class="section" id="inscriptions">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Pré-inscriptions en ligne</p>
+      <h2>Fini les dossiers papier à la rentrée</h2>
+      <p class="sub">Un formulaire public, sans compte, que les familles remplissent depuis leur téléphone.</p>
+    </header>
+    <ol class="flow">
+      <li class="reveal"><span>1</span><h3>La famille remplit</h3><p>Enfants, responsables, infos médicales, droit à l’image, règlement intérieur et mention RGPD.</p></li>
+      <li class="reveal"><span>2</span><h3>Elle reçoit un numéro</h3><p>Un dossier PI-2026-0001 et un email de confirmation, avec la cotisation calculée (réduction famille comprise).</p></li>
+      <li class="reveal"><span>3</span><h3>La mosquée traite</h3><p>Âge minimum et places par classe contrôlés, liste d’attente, refus ou validation.</p></li>
+      <li class="reveal"><span>4</span><h3>L’élève est inscrit</h3><p>La validation crée l’élève et ses responsables, sans doublon. Prêt pour l’appel.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- FAMILLES -->
+<section class="section section-soft" id="familles">
+  <div class="wrap duo">
+    <div class="phone reveal" aria-hidden="true">
+      <div class="phone-screen">
+        <div class="ph-head"><small>Bonjour</small><b>Votre famille</b><div class="ph-kids"><i class="on">Yasmine</i><i>Adam</i></div></div>
+        <div class="ph-tiles">
+          <div><small>Aujourd’hui</small><b>Arabe · 14 h</b></div>
+          <div><small>Présence</small><b>100 %</b></div>
+          <div><small>Dernière note</small><b>17/20</b></div>
+          <div><small>À faire</small><b>2 devoirs</b></div>
+        </div>
+        <div class="ph-list">
+          <p><i></i>Réviser la sourate Al-Mulk<em>samedi</em></p>
+          <p><i></i>Fiche de lecture n°3<em>dimanche</em></p>
+        </div>
+        <div class="ph-pay"><span>Cotisation réglée</span><b>✓</b></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Espace parents</p>
+      <h2 class="h2">Les parents suivent, sans appeler la mosquée</h2>
+      <p class="sub">Un résumé en tuiles, puis le détail : scolarité, planning, paiements. Un seul compte pour tous les enfants de la famille.</p>
+      <ul class="checks">
+        <li>Travail à faire regroupé par date</li>
+        <li>Notes, bulletins et compétences de Coran</li>
+        <li>Présences, absences et retards</li>
+        <li>Paiement groupé de plusieurs enfants, réduction famille de 10 % dès 2 enfants</li>
+        <li>Devoirs copiables en un message WhatsApp ou SMS</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SÉCURITÉ -->
+<section class="section" id="securite">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Sécurité et données</p>
+      <h2>Les données des enfants sont protégées</h2>
+    </header>
+    <div class="sec-grid">
+      <div class="sec reveal"><b>Double authentification</b><p>Connexion renforcée en option pour l’équipe.</p></div>
+      <div class="sec reveal"><b>Rôles et droits</b><p>Un enseignant ne voit que ses classes, un parent que ses enfants.</p></div>
+      <div class="sec reveal"><b>Journal de sécurité</b><p>Les actions sensibles sont tracées.</p></div>
+      <div class="sec reveal"><b>Déconnexion automatique</b><p>Session fermée après inactivité.</p></div>
+      <div class="sec reveal"><b>Sauvegardes</b><p>Export complet et sauvegarde PostgreSQL vérifiée.</p></div>
+      <div class="sec reveal"><b>RGPD</b><p>Consentements, droit à l’image et confidentialité intégrés.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN SOURCE -->
+<section class="section section-dark" id="open-source">
+  <div class="wrap duo">
+    <div class="reveal">
+      <p class="eyebrow gold">Open source</p>
+      <h2 class="h2 light">Un logiciel qui appartient à la communauté</h2>
+      <p class="sub light">Qalamio est publié sous licence MIT. Une mosquée peut l’héberger chez elle, l’adapter, et garde la main sur ses données. Il fait partie de MasjidWorks, le catalogue des outils libres pour les mosquées.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold btn-lg" href="#" data-mw="">Découvrir MasjidWorks</a>
+      </div>
+    </div>
+    <div class="stack reveal">
+      <p>Sous le capot</p>
+      <ul>
+        <li><b>React</b><small>+ TypeScript</small></li>
+        <li><b>Tailwind CSS</b><small>interface</small></li>
+        <li><b>Node.js</b><small>+ Express</small></li>
+        <li><b>PostgreSQL</b><small>+ Prisma</small></li>
+        <li><b>Docker</b><small>Coolify, Railway…</small></li>
+        <li><b>MIT</b><small>licence libre</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REJOINDRE -->
+<section class="section" id="rejoindre">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <p class="eyebrow">Phase de test</p>
+        <h2 class="h2">Votre école peut tester Qalamio</h2>
+        <p class="sub">La mosquée de Saint-Omer l’utilise déjà. Nous accompagnons quelques établissements test pour faire avancer le projet avec leurs retours.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg" href="#" data-mw="#mosquees-test">Proposer mon établissement</a>
+        <a class="btn btn-ghost btn-lg" href="#" data-mw="">Voir les autres outils</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span class="brand brand-light"><img src="assets/logo.png" alt="" width="30" height="30"><span>Qalamio</span></span>
+    <p>Gestion scolaire libre pour les écoles de mosquées · Un projet <a href="#" data-mw="">MasjidWorks</a></p>
+    <p class="small">© <span id="year"></span> · Licence MIT</p>
+  </div>
+</footer>
+
+<script>
+  /* Adresse du site MasjidWorks (sans / final). Laisser vide pour rester sur cette page. */
+  window.MASJIDWORKS_URL = '';
+</script>
+<script src="assets/main.js"></script>
+</body>
+</html>
