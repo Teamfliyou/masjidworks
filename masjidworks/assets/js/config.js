@@ -77,7 +77,7 @@ window.MASJIDWORKS = {
       icone: 'building',
       description: 'L’administration de l’association, pour un bureau mieux organisé et des comptes plus clairs.',
       points: ['Comptabilité', 'Réunions', 'Secrétariat'],
-      url: '',      // ← coller ici le lien d'Amana quand il existe
+      url: 'https://t7daqr0lcs7nuiihhg4lrosx.91.134.138.16.sslip.io',  // vitrine Amana (adresse provisoire Coolify)
       source: ''
     },
 
