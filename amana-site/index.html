@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amana — Les comptes de la mosquée, clairs et à jour</title>
+<meta name="description" content="Amana, l’outil de gestion de l’association de la mosquée : adhérents et cotisations, relevé de banque, dons et promesses, reçus fiscaux, bilan par activité, réunions et échéances.">
+<meta name="theme-color" content="#14231E">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a href="#top" class="brand"><img src="assets/logo.png" alt="" width="36" height="36"><span>Amana</span></a>
+    <nav class="nav" aria-label="Navigation">
+      <a href="#fonctions">Fonctionnalités</a>
+      <a href="#banque">Banque</a>
+      <a href="#recus">Reçus fiscaux</a>
+      <a href="#securite">Sécurité</a>
+      <a href="#masjidworks">MasjidWorks</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#rejoindre">Rejoindre les tests</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="menu" id="menu" hidden aria-label="Menu mobile">
+    <a href="#fonctions">Fonctionnalités</a><a href="#banque">Banque</a><a href="#recus">Reçus fiscaux</a><a href="#securite">Sécurité</a><a href="#masjidworks">MasjidWorks</a>
+    <a class="btn btn-primary" href="#rejoindre">Rejoindre les tests</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ACCUEIL -->
+<section class="hero">
+  <div class="hero-deco" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="grid-lines"></div></div>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <a class="pill rise" href="#" data-mw="">
+        <span class="dot"></span><span>Un projet <b>MasjidWorks</b> · en phase de test</span>
+      </a>
+      <h1 class="rise d1">Les comptes de la mosquée,<br><em>clairs et à jour.</em></h1>
+      <p class="lead rise d2">Adhérents et cotisations, relevé de banque, dons et promesses, reçus fiscaux, bilan, réunions et échéances : Amana réunit l’administration de l’association au même endroit — pour le trésorier comme pour tout le bureau.</p>
+      <div class="hero-actions rise d3">
+        <a class="btn btn-primary btn-lg" href="#rejoindre">Devenir association test
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost btn-lg" href="#fonctions">Voir les fonctionnalités</a>
+      </div>
+      <ul class="trust rise d4">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Utilisé à Saint-Omer</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Reprise du tableur Excel</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Double authentification</li>
+      </ul>
+    </div>
+
+    <!-- Maquette de l'application -->
+    <div class="mock rise d3" aria-hidden="true">
+      <div class="mock-win">
+        <div class="mock-top"><i></i><i></i><i></i><span>Tableau de bord · 2026</span></div>
+        <div class="mock-body">
+          <aside class="mock-side">
+            <b class="on"></b><b></b><b></b><b></b><b></b><b></b><b></b>
+          </aside>
+          <div class="mock-main">
+            <div class="kpis">
+              <div><small>À jour</small><strong><span data-count="87">87</span>%</strong></div>
+              <div><small>Adhérents</small><strong data-count="212">212</strong></div>
+              <div><small>Reçus émis</small><strong data-count="64">64</strong></div>
+            </div>
+            <div class="mock-chart">
+              <span style="--h:52%"></span><span style="--h:60%"></span><span style="--h:48%"></span><span style="--h:74%"></span><span style="--h:66%"></span><span style="--h:81%"></span><span style="--h:72%"></span><span style="--h:92%"></span>
+            </div>
+            <div class="mock-rows">
+              <p><i class="ok"></i>Relevé de novembre importé<em>fait</em></p>
+              <p><i class="wait"></i>4 lignes à classer<em>à faire</em></p>
+              <p><i class="ok"></i>2 demandes d’adhésion<em>nouveau</em></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card fc1">
+        <span class="fc-ico">✓</span>
+        <div><b>Cotisation encaissée</b><small>Mars et avril · virement</small></div>
+      </div>
+      <div class="float-card fc2">
+        <span class="fc-ico gold">€</span>
+        <div><b>Reçu fiscal émis</b><small>N° 2026-0042</small></div>
+      </div>
+    </div>
+  </div>
+  <p class="mock-note wrap">Illustration : les chiffres sont des exemples.</p>
+</section>
+
+<!-- BANDEAU -->
+<div class="band" aria-hidden="true"><div class="band-track" id="band"></div></div>
+
+<!-- POUR QUI -->
+<section class="section" id="pour-qui">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Pour tout le bureau</p>
+      <h2>Le tableur de la mosquée, en mieux</h2>
+      <p class="sub">Amana reprend votre tableur existant et garde ce qui marche : les mêmes catégories, les mêmes habitudes, sans ressaisie.</p>
+    </header>
+    <div class="roles">
+      <article class="role reveal">
+        <span class="role-ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 21h18"/><path d="M12 3l9 5H3z"/></svg></span>
+        <h3>Trésorier</h3>
+        <p>Le relevé de banque importé en fin de mois, chaque ligne « ajustée » en un clic, les caisses comptées.</p>
+        <ul><li>Classement automatique</li><li>Chèques et remises suivis</li><li>Bilan par activité</li></ul>
+      </article>
+      <article class="role reveal">
+        <span class="role-ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16.5 14.6c2.6.3 4.4 2 5 5"/></svg></span>
+        <h3>Adhérents et donateurs</h3>
+        <p>Une fiche par personne : cotisation mois par mois, dons, promesses, relances et reçus fiscaux.</p>
+        <ul><li>Adhésion en ligne</li><li>Relances WhatsApp, SMS, email</li><li>Reçu annuel par donateur</li></ul>
+      </article>
+      <article class="role reveal">
+        <span class="role-ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M8 14h3M8 17h6"/></svg></span>
+        <h3>Président et secrétariat</h3>
+        <p>Réunions et procès-verbaux, décisions, instances, dossier de l’association, inventaire et échéances.</p>
+        <ul><li>Agenda partagé</li><li>Rappels par email</li><li>Clôture et archives</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FONCTIONNALITÉS -->
+<section class="section section-soft" id="fonctions">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Fonctionnalités</p>
+      <h2>Tout ce que le bureau fait déjà… sans le tableur à rallonge</h2>
+    </header>
+    <div class="tabs reveal" role="tablist" aria-label="Catégories" id="tabs">
+      <button role="tab" aria-selected="true" data-cat="all">Tout</button>
+      <button role="tab" aria-selected="false" data-cat="adh">Adhérents</button>
+      <button role="tab" aria-selected="false" data-cat="compta">Comptabilité</button>
+      <button role="tab" aria-selected="false" data-cat="dons">Dons et reçus</button>
+      <button role="tab" aria-selected="false" data-cat="bureau">Bureau</button>
+    </div>
+    <div class="features" id="features"></div>
+  </div>
+</section>
+
+<!-- BANQUE -->
+<section class="section section-dark" id="banque">
+  <div class="wrap releve">
+    <div class="releve-text reveal">
+      <p class="eyebrow gold">Banque et caisse</p>
+      <h2>Le relevé de banque, ajusté en quelques clics</h2>
+      <p class="sub">Les virements, chèques et paiements par carte ne se saisissent pas : on importe le fichier de la banque en fin de mois, et Amana range ce qu’il reconnaît.</p>
+      <ol class="steps">
+        <li><span><b>Import du relevé</b> (Excel, CSV ou OFX), sans doublon même si deux fichiers se recouvrent.</span></li>
+        <li><span><b>Classement automatique</b> d’après l’historique : virements des adhérents, factures, salaires…</span></li>
+        <li><span><b>Ajuster</b> le reste : cotisation, don, construction, école, épicerie, dépense.</span></li>
+        <li><span><b>Découper</b> une remise de chèques ou un versement HelloAsso, personne par personne.</span></li>
+      </ol>
+    </div>
+    <div class="stmt reveal" id="stmt" aria-label="Exemple de relevé">
+      <div class="stmt-head"><span>Relevé · novembre</span><span id="stmt-count">0 / 6 classées</span></div>
+      <div id="lines"></div>
+      <div class="stmt-foot"><span>Exemple fictif</span><span>Solde rapproché <b>✓</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ADHÉSION EN LIGNE -->
+<section class="section" id="adhesion">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Adhésion en ligne</p>
+      <h2>Un bulletin qui se remplit depuis le téléphone</h2>
+      <p class="sub">Un formulaire public, sans compte, et une affiche avec son QR code pour le hall de la mosquée. Le bulletin papier reste possible.</p>
+    </header>
+    <ol class="flow">
+      <li class="reveal"><span>1</span><h3>La personne remplit</h3><p>Coordonnées, cotisation mensuelle (20, 25, 30 € ou autre), mode de paiement, mois de début, préférences de contact.</p></li>
+      <li class="reveal"><span>2</span><h3>Elle reçoit les consignes</h3><p>Le RIB et le libellé du virement s’affichent, et un email « demande bien reçue » part tout seul.</p></li>
+      <li class="reveal"><span>3</span><h3>Le bureau valide</h3><p>Une pastille signale chaque demande. Une fiche existante (même nom, téléphone ou email) est complétée.</p></li>
+      <li class="reveal"><span>4</span><h3>L’adhérent est accueilli</h3><p>Fiche créée avec son numéro, email de bienvenue, cotisation suivie mois par mois.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- REÇUS FISCAUX -->
+<section class="section section-soft" id="recus">
+  <div class="wrap duo">
+    <div class="paper reveal" aria-hidden="true">
+      <span class="stamp">Exemple</span>
+      <div class="pp-top"><img src="assets/logo.png" alt=""><div><small>Reçu n°</small><b>2026-0042</b></div></div>
+      <div class="pp-title">Reçu au titre des dons</div>
+      <div class="pp-row"><span>Bénéficiaire</span><b>Association de la mosquée</b></div>
+      <div class="pp-row"><span>Donateur</span><b>M. Exemple</b></div>
+      <div class="pp-sum"><span>Somme versée</span><b><span data-count="480">480</span>,00 €</b><small>quatre cent quatre-vingts euros</small></div>
+      <div class="pp-row"><span>Forme · nature</span><b>Don manuel · numéraire</b></div>
+      <div class="pp-row"><span>Mode de versement</span><b>Virement · chèque</b></div>
+      <div class="pp-sign"><span>Le trésorier</span><i>Signature</i></div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Reçus fiscaux</p>
+      <h2 class="h2">Les reçus de janvier, sans y passer le week-end</h2>
+      <p class="sub">Les rubriques et mentions du modèle Cerfa n° 11580, au format A4, avec le détail des versements de l’année. Émis un par un ou en série, envoyés par email en PDF.</p>
+      <ul class="checks">
+        <li>Reçu annuel par donateur, et pour les cotisations sur demande</li>
+        <li>Registre numéroté (2026-0001…), informations figées à l’émission</li>
+        <li>Signature scannée recopiée sur chaque reçu</li>
+        <li>Envoi groupé par email, avec aperçu de chaque message</li>
+        <li>Récapitulatif pour la déclaration annuelle des dons</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SÉCURITÉ -->
+<section class="section" id="securite">
+  <div class="wrap">
+    <header class="head reveal">
+      <p class="eyebrow">Sécurité et données</p>
+      <h2>Des données sensibles, traitées comme telles</h2>
+      <p class="sub">Les fiches d’adhérents d’une mosquée révèlent une appartenance religieuse : ce sont des données sensibles au sens du RGPD.</p>
+    </header>
+    <div class="sec-grid">
+      <div class="sec reveal"><b>Double authentification</b><p>Exigée en ligne, avec Google ou Microsoft Authenticator.</p></div>
+      <div class="sec reveal"><b>Accès limités</b><p>Deux comptes d’accès au maximum pour le bureau.</p></div>
+      <div class="sec reveal"><b>Déconnexion automatique</b><p>Après 10 minutes sans activité, avec un avertissement avant.</p></div>
+      <div class="sec reveal"><b>Sauvegardes chaque nuit</b><p>Gardées 30 jours puis une par mois, téléchargeables à tout moment.</p></div>
+      <div class="sec reveal"><b>Journal</b><p>Les modifications importantes sont tracées.</p></div>
+      <div class="sec reveal"><b>Consentements</b><p>Préférences de contact respectées, nom affiché seulement avec l’accord de l’adhérent.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MASJIDWORKS -->
+<section class="section section-dark" id="masjidworks">
+  <div class="wrap duo">
+    <div class="reveal">
+      <p class="eyebrow gold">MasjidWorks</p>
+      <h2 class="h2 light">Né dans une mosquée, pensé pour toutes</h2>
+      <p class="sub light">Amana est né à la mosquée de Saint-Omer, à côté de Qalamio pour l’école. Il s’installe sur le serveur de l’association, qui garde la main sur ses données. Il fait partie de MasjidWorks, le catalogue des outils pour les mosquées.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold btn-lg" href="#" data-mw="">Découvrir MasjidWorks</a>
+      </div>
+    </div>
+    <div class="stack reveal">
+      <p>Sous le capot</p>
+      <ul>
+        <li><b>React</b><small>+ TypeScript</small></li>
+        <li><b>Tailwind CSS</b><small>interface</small></li>
+        <li><b>Node.js</b><small>+ Express</small></li>
+        <li><b>PostgreSQL</b><small>+ Prisma</small></li>
+        <li><b>Docker</b><small>Coolify ou Caddy</small></li>
+        <li><b>HelloAsso · Brevo</b><small>paiements et emails</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- REJOINDRE -->
+<section class="section" id="rejoindre">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <p class="eyebrow">Phase de test</p>
+        <h2 class="h2">Votre association peut tester Amana</h2>
+        <p class="sub">La mosquée de Saint-Omer l’utilise déjà pour ses comptes. Nous accompagnons quelques associations test pour faire avancer le projet avec leurs retours.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary btn-lg" href="#" data-mw="#mosquees-test">Proposer mon association</a>
+        <a class="btn btn-ghost btn-lg" href="#" data-mw="">Voir les autres outils</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <span class="brand brand-light"><img src="assets/logo.png" alt="" width="30" height="30"><span>Amana</span></span>
+    <p>Adhérents et comptabilité des mosquées · Un projet <a href="#" data-mw="">MasjidWorks</a></p>
+    <p class="small">© <span id="year"></span></p>
+  </div>
+</footer>
+
+<script>
+  /* Adresse du site MasjidWorks (sans / final). Laisser vide pour rester sur cette page. */
+  window.MASJIDWORKS_URL = 'https://kethsbeslwju4wsbk3jidra8.91.134.138.16.sslip.io';
+</script>
+<script src="assets/main.js"></script>
+</body>
+</html>
